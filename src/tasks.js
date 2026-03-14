@@ -1,5 +1,5 @@
 function addTask(task){
-console.log("Task added:", task);
+console.log("New task:", task);
 }
 addTask("Learn Git");
 
